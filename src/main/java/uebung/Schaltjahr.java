@@ -9,6 +9,8 @@ public class Schaltjahr {
 		System.out.println("1967 war ein Schaltjahr: " + schaltjahrTest(1967));
 		System.out.println("1590 war ein Schaltjahr: " + schaltjahrTest(1590));
 
+		System.out.println("test");
+
 	}
 	
 	public static boolean schaltjahrTest (int jahr) {
