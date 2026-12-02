@@ -13,7 +13,7 @@ public class SchaltjahrTest {
 
     @Test
     public void testJahr1960IstSchaltjahr() { //sollte True sein
-        assertFalse(Schaltjahr.schaltjahrTest(1960));
+        assertTrue(Schaltjahr.schaltjahrTest(1960));
     }
 
     @Test
