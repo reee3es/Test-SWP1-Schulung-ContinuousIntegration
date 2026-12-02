@@ -1,5 +1,5 @@
 name: Java CI with Maven  
-run-name: "\${{ github.actor }}: \${{ github.event.head\_commit.message }}"
+run-name: "${{ github.actor }}: ${{ github.event.head\_commit.message }}"
 
 on:  
   push:  
